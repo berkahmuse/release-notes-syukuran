@@ -17,9 +17,9 @@
   - sha256 both runs: 47a1c626fedfad4f545d017829f42adb3569d4f6d06137724e9d727fdb8183e3 — byte-identical
   - entry.txt: 112 chars / 114 bytes, UTF-8, not whitespace-only — gate PASS
 - Repo: https://github.com/berkahmuse/release-notes-syukuran (public, branch master)
-- Commit: (see git log)
+- Commit: 8c9501b (entry commit)
 - About: homepage = bounty URL, topic makefun (verified via gh repo view)
-- Badges: rank.svg / reward.svg (correct /badge/<slug>/berkahmuse/<repo>/ format)
-- GitHub repo creation: (see below)
+- Badges: rank.svg HTTP 200, reward.svg HTTP 200 (correct /badge/<slug>/berkahmuse/<repo>/ format)
+- GitHub repo creation: no rate limit hit
 - No execution-risk/security block encountered on any command
 - NOT submitted, NOT bundled (builder only — verifier + submit by parent run)
