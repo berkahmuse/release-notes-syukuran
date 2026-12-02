@@ -11,8 +11,8 @@ const ENTRY =
   "v1.7.2 — Fixed: phone checked 40 times during a 5-minute wait. Root cause: nothing. Nothing happened. [BUG-0093]";
 
 const chars = [...ENTRY].length;
-if (chars < 1 || chars > 160 || ENTRY.trim().length === 0) {
-  throw new Error(`entry length ${chars} out of range 1-160`);
+if (chars < 1 || chars > 160 || ENTRY.trim().length === 0 || ENTRY.includes("\n")) {
+  throw new Error(`entry length ${chars} out of range 1-160 or not one line`);
 }
 
 mkdirSync("/output", { recursive: true });
